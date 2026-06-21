@@ -1,9 +1,8 @@
-# Example Mod
+<p align="center">
+  <a href="https://www.curseforge.com/minecraft/mc-mods/more-pickaxe-damage"><img src="https://i.postimg.cc/p9s9FH51/ohhyeah.webp"></a>
+</p>
 
-## Setup
+Find out new uses for the pickaxe with changed damage stats. No longer just sitting uselessly in your hotbar, maybe you can use them to fight. This mod simply changes the attack damage and attack speed of the pickaxes.
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
-
-## License
-
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+<img src="https://cdn.modrinth.com/data/cached_images/49055a82a99f2973f098ec6c17f7741b8fc270eb_0.webp">
+<i>the player uses the pick to his advantage during the night.</i>
