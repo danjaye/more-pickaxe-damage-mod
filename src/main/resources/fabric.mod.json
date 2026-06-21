@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "more_pickaxe_damage_mod",
+	"version": "${version}",
+	"name": "More Pickaxe Damage",
+	"description": "More Damage for your Pickaxes",
+	"authors": [
+		"danjaye"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/more_pickaxe_damage_mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+          "lol.danjaye.MorePickaxeDamageMod"
+		],
+		"client": [
+          "lol.danjaye.client.ExampleModClient"
+		]
+	},
+	"mixins": [
+      "more_pickaxe_damage_mod.mixins.json",
+		{
+			"config": "more_pickaxe_damage_mod.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
